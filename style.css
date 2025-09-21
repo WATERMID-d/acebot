@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(15, 15, 15);
+}
+
+h1{
+    text-align: center;
+    color: white;
+}
+
+h2{
+    text-align: center;
+    color: white;
+}
+
+#p1{
+    text-align: center;
+    color: white;
+}
+
+#p2{
+    text-align: center;
+    color: white;
+}
+
+#p3{
+    text-align: center;
+    color: white;
+}
+
+h3{
+    color: white;
+    text-align: center;
+}
+
+h4{
+    text-align: center;
+    color:white;
+}
+
+a{
+    text-align: center;
+}
